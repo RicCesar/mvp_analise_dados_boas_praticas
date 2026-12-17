@@ -2,7 +2,7 @@
 
 **MVP de Análise de Dados e Boas Práticas** | Ricardo César Santos Mendes Costa
 
-[Ver notebook no GitHub](https://github.com/RicCesar/mvp_analise_dados_boas_praticas/blob/main/Ricardo_Costa_MVP_Sprint_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) | **Google Colab:** [Abrir notebook no Google Colab](https://colab.research.google.com/github/RicCesar/mvp_analise_dados_boas_praticas/blob/main/Ricardo_Costa_MVP_Sprint_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
+**GitHub:** [Ver notebook no GitHub](https://github.com/RicCesar/mvp_analise_dados_boas_praticas/blob/main/Ricardo_Costa_MVP_Sprint_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) | **Google Colab:** [Abrir notebook no Google Colab](https://colab.research.google.com/github/RicCesar/mvp_analise_dados_boas_praticas/blob/main/Ricardo_Costa_MVP_Sprint_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
 
 ## Objetivo
 
